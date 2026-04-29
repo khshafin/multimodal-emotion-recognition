@@ -1,0 +1,28 @@
+{
+  "trial": 4,
+  "true_label": "HALV",
+  "dropped_eeg": [
+    "AF3",
+    "F3",
+    "FC5",
+    "FC1",
+    "C3",
+    "Fz",
+    "F4",
+    "Cz",
+    "CP6"
+  ],
+  "dropped_periph": [
+    "hEOG",
+    "Respiration"
+  ],
+  "eeg_text": "EEG Signal Summary:\n  Frontal region (4/8 channels available):\n    delta (1-4Hz): 6680.856 uV2\n    theta (4-8Hz): 1201624.087 uV2\n    alpha (8-13Hz): 562147.913 uV2\n    beta (13-30Hz): 161680.964 uV2\n    gamma (30-45Hz): 35559.116 uV2\n  Temporal region (2/2 channels available):\n    delta (1-4Hz): 6211.328 uV2\n    theta (4-8Hz): 1308884.058 uV2\n    alpha (8-13Hz): 652996.178 uV2\n    beta (13-30Hz): 232788.020 uV2\n    gamma (30-45Hz): 118896.124 uV2\n  Central region (2/4 channels available):\n    delta (1-4Hz): 3832.175 uV2\n    theta (4-8Hz): 435318.687 uV2\n    alpha (8-13Hz): 470378.232 uV2\n    beta (13-30Hz): 92314.800 uV2\n    gamma (30-45Hz): 15223.634 uV2\n  Parietal region (6/6 channels available):\n    delta (1-4Hz): 6333.024 uV2\n    theta (4-8Hz): 986486.776 uV2\n    alpha (8-13Hz): 809513.296 uV2\n    beta (13-30Hz): 137772.806 uV2\n    gamma (30-45Hz): 28665.877 uV2\n  Occipital region (3/3 channels available):\n    delta (1-4Hz): 4370.911 uV2\n    theta (4-8Hz): 818242.908 uV2\n    alpha (8-13Hz): 877047.057 uV2\n    beta (13-30Hz): 143234.860 uV2\n    gamma (30-45Hz): 29677.944 uV2",
+  "periph_text": "Peripheral Physiological Signals:\n  hEOG: [UNAVAILABLE]\n  vEOG: mean=144.2384, std=103.0043, min=-103.3208, max=440.1782\n  zEMG: mean=240.6014, std=319.9093, min=-71.2582, max=828.1777\n  tEMG: mean=41.6118, std=62.6422, min=-79.6004, max=278.1177\n  GSR: mean=9473.4213, std=5122.9249, min=-588.2050, max=18599.3526\n  Respiration: [UNAVAILABLE]\n  BVP: mean=-2767.5651, std=8056.1529, min=-29772.9862, max=13217.0830\n  Temperature: mean=-0.0164, std=0.0190, min=-0.0519, max=0.0131",
+  "response": "QUADRANT: HALV  \nCONFIDENCE: Medium  \nREASONING: The elevated theta power (particularly in the frontal and parietal regions) indicates arousal/engagement, which suggests a high arousal state. However, the presence of high alpha power across multiple regions suggests a potential for low arousal, leading to some conflict in classification. The very high GSR further supports a high arousal classification, but the elevated alpha complicates the interpretation.  \nMISSING_IMPACT: The unavailability of hEOG and respiration data limits the ability to fully assess emotional state, contributing to moderate confidence.",
+  "parsed": {
+    "quadrant": "HALV",
+    "confidence": "Medium",
+    "reasoning": "The elevated theta power (particularly in the frontal and parietal regions) indicates arousal/engagement, which suggests a high arousal state. However, the presence of high alpha power across multiple regions suggests a potential for low arousal, leading to some conflict in classification. The very high GSR further supports a high arousal classification, but the elevated alpha complicates the interpretation.",
+    "missing_impact": "The unavailability of hEOG and respiration data limits the ability to fully assess emotional state, contributing to moderate confidence."
+  }
+}
